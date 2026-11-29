@@ -296,3 +296,4 @@ Não era sensor errado: as duas máquinas deram PID quase igual (Ender 34,4/15,3
 - Adicionado `[controller_fan cooler_eletronica]` no `printer.cfg`: pino `PC8` (FAN0 da Fly D5), motores X/Y/Z, 60%, `idle_timeout: 30`. Bico fica com o `heater_fan` existente. Mesmo esquema da Trident.
 - Aplicado direto no Pi por SSH (chave do notebook Legion-7 autorizada), com `FIRMWARE_RESTART`; Klipper voltou `ready`.
 - Pendente: confirmar fisicamente que a ventoinha liga ao mover os eixos.
+- (mesmo dia, ajuste p/ ABS em caixa) O `controller_fan` virou `[fan_generic cooler_eletronica]` (PC8) + macro `FAN_ELETRONICA` rodando a cada 3 s (`delayed_gcode ciclo_fan_eletronica`): parada e fria = off; motores X/Y/Z ativos = 60%; temp do chip da D5 >= 50 C = 100% (histerese: volta abaixo de 45 C). Limites nas variaveis `temp_liga`/`temp_desliga`. `shutdown_speed: 1.0` (liga no maximo se o Klipper cair).
