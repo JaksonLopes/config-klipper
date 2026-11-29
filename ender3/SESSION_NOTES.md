@@ -291,3 +291,8 @@ Não era sensor errado: as duas máquinas deram PID quase igual (Ender 34,4/15,3
 - **A verificar numa impressão real:** PID mais suave reage mais devagar a perturbações (ventoinha
   ligando, fluxo alto). Se o bico cair muito ao abrir a ventoinha, subir um pouco o `Kp`.
 - Pendente (Trident): mesmo teste quando terminar a impressão; ver item 46 do `SESSION_NOTES.md` dela.
+
+## 2026-11-29 — Ventoinha da eletrônica (controller_fan)
+- Adicionado `[controller_fan cooler_eletronica]` no `printer.cfg`: pino `PC8` (FAN0 da Fly D5), motores X/Y/Z, 60%, `idle_timeout: 30`. Bico fica com o `heater_fan` existente. Mesmo esquema da Trident.
+- Aplicado direto no Pi por SSH (chave do notebook Legion-7 autorizada), com `FIRMWARE_RESTART`; Klipper voltou `ready`.
+- Pendente: confirmar fisicamente que a ventoinha liga ao mover os eixos.
