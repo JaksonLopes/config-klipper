@@ -30,12 +30,13 @@ O inserto ficava baixo demais e o M3x20 não sobrava para fora da face de cima, 
 - Porca quadrada conferida: 5,5 mm de lado (informado pelo dono). Não impressa ainda.
 
 ## Espacador_BLTouch_{0,5 | 1,0 | 1,5 | 2,0}mm.stl
-Calços para regular a altura do BLTouch no carro (2026-11-29). Mesmas medidas do `Calcos_BLTouch`
-original (G-code de 2026-10-22, medido na camada 1, sem a compensação de pata de elefante):
+Calços para regular a altura do BLTouch no carro (2026-11-29), com o **contorno arredondado da aba
+do BLTouch** do carro v22 (medido no corte da aba e espelhado para ficar simétrico):
 
-- Placa **26,0 × 10,0 mm**, cantos vivos.
-- Dois furos **Ø3,4** (M3) a **18 mm** de distância (padrão do BLTouch), em x 4 e 22.
-- Furo central **Ø7,5** em x 13.
-- Espessuras 0,5 / 1,0 / 1,5 / 2,0 mm. Script: `reconstrucao/espacador.py` (lista `ESPESSURAS`).
+- **27,2 × 12,4 mm**: orelhas R4,6 em volta dos furos M3, topo e base retos a 6,2 mm do eixo dos
+  furos, transição inclinada como na aba, cantos R1.
+- Dois furos **Ø3,4** (M3) a **18 mm** de distância (padrão do BLTouch) e furo central **Ø7,5**
+  (mesmo do `Calcos_BLTouch` original).
+- Espessuras 0,5 / 1,0 / 1,5 / 2,0 mm. Script: `reconstrucao/espacador.py` (parâmetros no topo).
 - Para o de 0,5 mm sair na medida, use camada inicial de 0,25 (ou camadas de 0,1); com camada
   inicial 0,2 + 0,25 o fatiador entrega 0,45 mm.
